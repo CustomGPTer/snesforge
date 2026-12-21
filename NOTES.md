@@ -1,6 +1,5 @@
-SNESForge 2.0.3.
+SNESForge 2.0.4: fixes for saves and controls.
 
-- Settings now links to torusapps.com: Website, More apps, Privacy policy and Email. The in-app list of other apps is gone; More apps opens torusapps.com.
-- Check for updates now reads the signed list of versions on torusapps.com instead of asking GitHub, still only when you tap it.
+- Restoring a full backup now brings back games you had removed but kept the saves for, when the backup holds their game file. A saves-only restore leaves removed games as they are.
 
-Installs over the earlier version and keeps everything.
+Installs over the earlier version and keeps your games, saves and settings.
